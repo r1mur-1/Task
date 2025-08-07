@@ -1,0 +1,10 @@
+package ru.qs.edu;
+
+import ru.qs.edu.service.GameService;
+
+public class Main {
+    public static void main(String[] args) {
+        GameService gameService = new GameService();
+        gameService.startGame();
+    }
+}
